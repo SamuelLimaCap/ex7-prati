@@ -1,0 +1,7 @@
+package exercicios.models.exSeven;
+
+public class EntidadeNaoEncontradaException extends RuntimeException {
+  public EntidadeNaoEncontradaException(String message) {
+    super(message);
+  }
+}
